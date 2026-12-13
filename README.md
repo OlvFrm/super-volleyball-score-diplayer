@@ -77,5 +77,5 @@ Here is the first idea about all the electronical components needed.
 
 A simple drawing before 3D modelling.
 
-![box_drawing](images/box_drawing.png)
+![box_drawing](images/box_design.png)
 
